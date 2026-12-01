@@ -87,6 +87,11 @@ Fix failures first, then warnings.
 10. **Claude plugin directory.** If the repo ships or could ship a Claude plugin, start with
     "Decide first" in `references/claude-plugin-directory.md`. It says whether to submit, then
     covers the submission portal, Validate findings and the other plugin distribution routes.
+11. **Readiness re-check.** After any readiness PR (yours or an agent's), run the checklist in
+    `references/oss-readiness-lessons.md`. A first pass makes the repo look ready; the
+    follow-up makes it actually ready. It covers CI on the oldest documented Python version,
+    checksum-pinned CI downloads, honest eval tables, enabled contact channels, stale
+    pointers after content moves, and decorative files in the plugin folder.
 
 ## Step B: MCP server checklist (after Step A)
 
@@ -108,6 +113,10 @@ After you submit, confirm each listing with the listing checks in `references/au
 - Do not publish a benchmark that documents an unfixed live defect in someone's shipping product. Fix it first, then publish the general finding.
 - Do not keyword-stuff the About box or topics. Every keyword must be defensible and accurate.
 - Do not state registry behaviour or ranking mechanics as fact without a source. Flag it as an assumption.
+- Do not let CI download tools without a checksum, and do not claim a Python version CI
+  never runs. See `references/oss-readiness-lessons.md`.
+- Do not route security or conduct reports to a repo feature that is disabled. Verify the
+  channel works, or use an email address the org controls.
 
 ## Reporting back
 
