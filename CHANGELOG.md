@@ -4,6 +4,11 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-12-14
+
+### Changed
+- New plugin icon.
+
 ## [0.4.2] - 2026-12-14
 
 ### Changed
