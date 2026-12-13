@@ -1,14 +1,14 @@
 {
   "name": "github-seo-skill",
-  "displayName": "GitHub SEO Skill",
+  "displayName": "GitHub SEO Skill by Devkind",
   "icon": "./.claude-plugin/icon.png",
   "description": "Agent Skill for GitHub SEO: repo audit, search-ready README, pre-publish secret scan, launch order and MCP registry submissions.",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "author": {
     "name": "Devkind",
     "url": "https://devkind.com.au"
   },
-  "homepage": "https://github.com/devkindhq/github-seo-skill",
+  "homepage": "https://devkind.com.au/agent-skills/github-seo",
   "repository": "https://github.com/devkindhq/github-seo-skill",
   "license": "MIT",
   "keywords": ["github-seo", "repo-seo", "open-source", "readme", "mcp", "agent-skills"]
