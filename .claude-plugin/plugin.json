@@ -9,6 +9,9 @@
     "url": "https://devkind.com.au"
   },
   "homepage": "https://devkind.com.au/agent-skills/github-seo",
+  "documentationUrl": "https://devkind.com.au/agent-skills/github-seo",
+  "supportUrl": "https://devkind.com.au/contact",
+  "privacyPolicyUrl": "https://devkind.com.au/privacy-policy",
   "repository": "https://github.com/devkindhq/github-seo-skill",
   "license": "MIT",
   "keywords": ["github-seo", "repo-seo", "open-source", "readme", "mcp", "agent-skills"]
