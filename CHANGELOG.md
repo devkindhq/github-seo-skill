@@ -4,6 +4,11 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-12-14
+
+### Changed
+- New plugin icon with no cat-octopus figure. The directory refused 0.4.2 with "Brand: GitHub. Found in the icon".
+
 ## [0.4.2] - 2026-12-14
 
 ### Changed
