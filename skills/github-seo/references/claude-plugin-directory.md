@@ -109,9 +109,20 @@ Checklist before the first submit:
 - Documentation and support links on your own domain.
 
 Already submitted: pushing a new version does not change those fields. The Edit button opens
-Settings (auto-publish, contact email, tracked branch, delist), not the listing. Ask through Help
-and appeals in the dashboard [observed, 2026-12-13]. A new submission is the only self-serve
-route and loses the published listing [inference].
+Settings (auto-publish, contact email, tracked branch, delist), not the listing [observed,
+2026-12-13]. Help and appeals has no general request form: it shows Verified status, domain
+ownership proof and existing cases [observed, 2026-12-14]. To reach Anthropic about a plugin,
+open the plugin in the portal, open its menu and select Get help or Contact Anthropic, or email
+the directory team address the docs give, where replies can be delayed. Include the listing name,
+the organisation and the status shown [verified, 2026-12-14,
+claude.com/docs/directory/submission-status.md]. Whether they will change stored listing fields
+is not documented [unverified]. A new submission is the only self-serve route and likely loses
+the published listing [inference].
+
+Appeals: each decision can be appealed once. If Anthropic agrees on a refused version, that
+version is published, but a new commit replaces the version and the appeal no longer applies.
+Appeal a rejected submission before you edit or resubmit it [verified, 2026-12-14,
+claude.com/docs/plugins/submit.md].
 
 ## The five steps
 
@@ -181,6 +192,14 @@ From claude.com/docs/plugins/pre-submission-checklist.md [verified, 2026-11-02; 
 | The main thing the plugin does is generate images, video, audio, voice, music, avatars or 3D with AI models [observed, 2026-12-13, directory policy finding] | Refused. Only fix: remove generation so the main job is something else, or limit output to fixed renders (charts, slides, exports) and arranging media the user supplies |
 | Commands, scripts or settings that name a file to run, or files in `bin/` [observed, 2026-12-13, directory policy finding] | Finding. Fix: take the file name out of commands, or a Verified organisation ships the code as a readable script |
 | Text that tells the user to install or download code (a server set-up command, a clone, a package runner) in an organisation that is not Verified [observed, 2026-12-13, directory policy finding] | Finding that can refuse the version. In docs it clears by rewording. For an install command, point to the tool's own install instructions instead |
+
+AI media generation, from the directory policy, section 4B: software that uses AI models to
+generate images, video or audio is not allowed, except "design-focused image software" that only
+creates visual aids such as slides, diagrams, charts, UI mockups, logos or other design assets,
+and does not offer standalone image generation as a service. Text-to-image, image editing and
+people generation that are not purely design focused, plus all video and audio generation, are
+excluded [verified, 2026-12-14, support.claude.com/en/articles/13145358]. A plugin whose skills
+stay inside design assets has a documented case; general image generation does not [inference].
 
 The checklist does not name `docker run`. A `docker run` command does not run a file in the plugin,
 so expect the same "MCP server command wasn't read" hold [inference, 2026-11-09].
