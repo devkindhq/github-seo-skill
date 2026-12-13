@@ -4,6 +4,11 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-14
+
+### Changed
+- Claude plugin directory (2026-12-13): a "Set these before the first submission" section (listing details lock at the first submission), four more directory policy findings, the icon format from the docs, the Claude GitHub App replacing the push webhook, and version states.
+
 ## [0.4.0] - 2026-11-16
 
 ### Changed
