@@ -1,9 +1,6 @@
 # OSS readiness lessons from follow-up fixes
 
-Lessons taken from real follow-up commits that fixed a first open-source-readiness pass.
-Source: gitleaks-guard commit `43da95c` on `feat/open-source-ready`, 2026-12-01, written by
-the repo owner after reviewing an agent-produced readiness PR. The commit message said:
-"fix: pass CI on Python 3.9 and correct public docs". Every lesson below is [observed]
+Lessons taken from real follow-up commits from a production grade open source repository. Every lesson below is [observed]
 from that commit unless noted.
 
 ## Philosophy
@@ -54,8 +51,8 @@ exact command per tool, and the reading instruction next to the table.
 
 ## 4. One maintainer identity, stated consistently
 
-The first pass wrote "Maintained by Uzair Ahmed" (a person). The fix changed it to
-"Maintained by [Devkind](https://devkind.com.au)" (the org) [observed]. The template says
+The first pass wrote "Maintained by <First Name> <Last Name>" (a person). The fix changed it to
+"Maintained by [<Organisation Name>](<Organisation Site>)" (the org) [observed]. The template says
 "Built by Org. Maintained by Name", but the owner chose org-only. Reason inferred: a
 person-named maintainer invites direct email and personal exposure; the org line routes
 contact and survives maintainer changes. Follow the owner's choice on identity wording;
@@ -64,7 +61,7 @@ offer both, apply one.
 ## 5. Real contact channel over GitHub-only forms
 
 The first pass routed conduct and security reports through the GitHub private
-vulnerability advisory form [observed]. The fix routed them to security@devkind.com.au and
+vulnerability advisory form [observed]. The fix routed them to <Security email of Organisation> and
 made the GitHub form secondary [observed].
 
 - A GitHub form works only if private vulnerability reporting is enabled. It was OFF in
