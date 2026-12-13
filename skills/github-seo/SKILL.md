@@ -87,6 +87,8 @@ Fix failures first, then warnings.
 10. **Claude plugin directory.** If the repo ships or could ship a Claude plugin, start with
     "Decide first" in `references/claude-plugin-directory.md`. It says whether to submit, then
     covers the submission portal, Validate findings and the other plugin distribution routes.
+    Listing details lock at the first submission, so run "Set these before the first submission"
+    in `references/claude-plugin-directory.md` before submitting.
 
 ## Step B: MCP server checklist (after Step A)
 
